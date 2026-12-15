@@ -1,0 +1,30 @@
+﻿<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苍野 · 两军对垒</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#172523;color:#fff2d1;font:15px "Microsoft YaHei",sans-serif;overflow:hidden}
+canvas,main{position:absolute;inset:0}main{pointer-events:none;background:linear-gradient(#0b191dda,transparent 18%,transparent 72%,#091419f5);text-shadow:0 2px 5px #111}
+header{display:flex;align-items:center;gap:18px;padding:3vh 4vw}b,button{font: bold 22px SimSun,serif;letter-spacing:3px}b{font-size:30px;color:#efcc89}small{margin-left:auto;color:#eee0bd}
+footer{position:absolute;bottom:3vh;width:100%;text-align:center}button{pointer-events:auto;cursor:pointer;background:#16282cec;color:#ffe5af;border:1px solid #bf9e68;padding:13px 2vw;margin:4px;box-shadow:inset 0 0 0 3px #142328,inset 0 0 0 4px #806945}
+button:hover{background:#905334}button:disabled{opacity:.55;cursor:default}#reset{font-size:15px;padding:16px}
+span{position:absolute;transform:translate(-50%,-100%);padding:4px 8px;background:#142028e8;white-space:nowrap;font-size:13px;border-left:3px solid var(--c)}i{display:block;margin-top:4px;height:4px;background:repeating-linear-gradient(90deg,var(--c) 0 22%,transparent 22% 25%)}
+@media(max-width:650px){header{font-size:11px;gap:6px}b{font-size:20px}button,#reset{font-size:13px;padding:10px 6px;letter-spacing:1px}span{font-size:10px;padding:3px}p{font-size:12px}}
+
+a,button,input,select{pointer-events:auto;cursor:pointer}a{color:#fce2ac}
+#controls button,select{font:15px "Microsoft YaHei";background:#182928;color:#f9e2af;border:1px solid #b39869;padding:7px 12px;letter-spacing:1px}
+#controls input{width:min(40vw,520px);accent-color:#efc478;vertical-align:middle}
+#count{display:inline-block;width:92px;font:13px monospace}
+.focus{outline:2px solid #ffda77;background:#684124}.target{outline:2px solid #f68c6f}
+#status{margin:6px auto;font-weight:bold}
+footer{bottom:2vh}
+@media(max-width:650px){#controls button,select{font-size:12px;padding:5px 6px}}
+</style>
+<body><main><header><b>苍野</b>北境河谷　/　四对四<small><a href="field.html">八阵川</a>　<a id="other" href="?second">第二局</a>　<a id="mode" href="?demo">特效演示</a></small></header>
+<footer><p id="status">选择战法，观看蓝方中军发动攻势</p><div id="demo"><button id="rain">万箭齐发</button><button id="rush">南蛮入侵</button><button id="reset">重置战场</button></div>
+<div id="controls"><input id="position" type="range" min="0" value="0" aria-label="回放进度"><output id="count"></output><br>
+<button data-step="-1">上一步</button><button id="toggle">播放</button><button data-step="1">下一步</button>
+<select id="speed" aria-label="速度"><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></div></footer></main>
+<script src="battle.js"></script></body></html>
+
+
+

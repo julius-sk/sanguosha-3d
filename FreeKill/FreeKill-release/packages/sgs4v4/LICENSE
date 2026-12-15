@@ -1,0 +1,26 @@
+sgs4v4 - a custom 4v4 identity game mode ("4v4 身份战") for FreeKill
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+The full text of the GNU General Public License version 3 ships with FreeKill
+itself (file "LICENSE" in the FreeKill installation directory) and is also
+available at <https://www.gnu.org/licenses/gpl-3.0.html>.
+
+Relationship to FreeKill
+------------------------
+This package is an extension for FreeKill (新月杀), which is licensed under
+GPL-3.0. It is written against FreeKill's Lua APIs (GameMode, GameLogic,
+trigger skills, requests) and follows the structure of FreeKill's built-in
+role mode; it is therefore a derived work and is distributed under the same
+licence (GPL-3.0-or-later). It contains no code copied from other packages.
+
+The files under test/ load FreeKill's own test helper
+(test/lua/lib/fake_backend.lua of the FreeKill installation) at run time; they
+do not include a copy of it.

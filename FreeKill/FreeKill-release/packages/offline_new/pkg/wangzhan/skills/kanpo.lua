@@ -1,0 +1,50 @@
+
+local kanpo = fk.CreateSkill{
+  name = "wzzz__kanpo",
+}
+
+Fk:loadTranslationTable {
+  ["wzzz__kanpo"] = "看破",
+  [":wzzz__kanpo"] = "你可以将一张黑色手牌当【无懈可击】使用。你使用的【无懈可击】不能被响应。",
+
+  ["#wzzz__kanpo"] = "看破：你可以将一张黑色手牌当【无懈可击】使用",
+
+  ["$wzzz__kanpo1"] = "此计奥妙，我已看破。",
+  ["$wzzz__kanpo2"] = "还有什么是我看不破的？",
+}
+
+kanpo:addEffect("viewas", {
+  anim_type = "control",
+  pattern = "nullification",
+  prompt = "#wzzz__kanpo",
+  handly_pile = true,
+  filter_pattern = {
+    min_num = 1,
+    max_num = 1,
+    pattern = ".|.|black|hand",
+  },
+  view_as = function(self, player, cards)
+    if #cards ~= 1 then return end
+    local card = Fk:cloneCard("nullification")
+    card.skillName = kanpo.name
+    card:addSubcard(cards[1])
+    return card
+  end,
+  enabled_at_response = function(self, player, response)
+    return not response
+  end,
+  enabled_at_nullification = function (self, player, data)
+    return #player:getHandlyIds() > 0
+  end
+})
+
+kanpo:addEffect(fk.PreCardUse, {
+  can_refresh = function(self, event, target, player, data)
+    return target == player and player:hasSkill(kanpo.name) and data.card.trueName == "nullification"
+  end,
+  on_refresh = function(self, event, target, player, data)
+    data:setDisresponsive()
+  end,
+})
+
+return kanpo

@@ -1,0 +1,169 @@
+initial 1 4 4
+initial 2 4 4
+initial 3 3 3
+initial 4 5 5
+initial 5 4 4
+initial 6 3 3
+initial 7 4 4
+initial 8 3 3
+card 1 iron_chain 6 8
+card 1 dilu 1
+card 1 slash 3
+health 3 2 3
+card 1 analeptic 1
+card 2 iron_chain 3 7
+card 2 dismantlement 8
+card 2 five_elements_fan 2
+card 2 fire__slash 8
+health 8 2 3
+health 3 1 3
+health 6 2 3
+health 7 3 4
+card 2 supply_shortage 3
+card 3 snatch 2
+card 3 triblade 3
+card 3 spear 3
+card 3 qinggang_sword 3
+card 3 peach 3
+health 3 2 3
+card 3 amazing_grace 1 2 3 4 5 6 7 8
+card 4 iron_chain 6 8
+card 4 crossbow 4
+card 4 double_swords 4
+card 4 savage_assault 1 2 3 5 6 7 8
+health 5 3 4
+health 6 1 3
+health 7 2 4
+health 8 1 3
+health 1 3 4
+health 2 3 4
+health 3 1 3
+card 4 slash 6
+response 6 jink
+card 5 snatch 6
+card 5 dayuan 5
+card 5 savage_assault 1 2 3 4 6 7 8
+health 6 0 3
+card 7 peach 6
+health 6 1 3
+health 7 1 4
+health 8 0 3
+card 7 peach 8
+health 8 1 3
+health 1 2 4
+health 2 2 4
+health 3 0 3
+card 7 peach 3
+health 3 1 3
+health 4 4 5
+card 5 slash 3
+health 3 0 3
+card 7 peach 3
+health 3 1 3
+card 6 slash 5
+health 5 2 4
+card 7 eight_diagram 7
+health 3 2 3
+card 7 analeptic 7
+card 8 iron_chain 6 5
+card 8 dark_armor 8
+card 8 archery_attack 1 2 3 4 5 6 7
+health 1 1 4
+health 2 1 4
+health 3 1 3
+health 4 3 5
+health 5 1 4
+health 6 0 3
+waiting 6
+dead 6
+health 6 0 4
+health 6 4 4
+replacement 6 4 4
+health 6 4 4
+health 7 0 4
+waiting 7
+dead 7
+health 7 0 4
+health 7 4 4
+replacement 7 4 4
+health 7 4 4
+card 8 analeptic 8
+card 1 duel 6
+health 6 3 4
+card 1 slash 8
+health 8 0 3
+dead 8
+eliminated 8
+card 2 slash 7
+health 7 3 4
+card 2 peach 2
+health 2 2 4
+card 2 indulgence 3
+card 4 savage_assault 1 2 3 5 6 7
+health 5 0 4
+waiting 5
+dead 5
+health 5 0 3
+health 5 3 3
+replacement 5 3 3
+health 5 3 3
+health 6 2 4
+health 7 2 4
+health 1 0 4
+waiting 1
+dead 1
+health 1 0 3
+health 1 3 3
+replacement 1 3 3
+health 1 3 3
+health 2 1 4
+health 3 0 3
+dead 3
+eliminated 3
+card 5 slash 6
+health 6 1 4
+card 6 iron_chain 5 2
+card 6 fire__slash 5
+health 5 2 3
+health 2 0 4
+dead 2
+eliminated 2
+card 6 blade 6
+card 6 guding_blade 6
+card 6 moon_spear 6
+card 6 peach 6
+health 6 2 4
+card 7 dismantlement 5
+card 7 dismantlement 5
+card 7 dismantlement 5
+card 7 snatch 1
+health 4 2 5
+card 7 god_salvation 1 4 5 6 7
+health 7 3 4
+health 4 3 5
+health 5 3 3
+health 6 3 4
+card 1 vine 1
+card 1 nioh_shield 1
+card 1 savage_assault 4 5 6 7
+health 4 2 5
+health 5 2 3
+health 6 2 4
+health 7 2 4
+card 1 slash 7
+health 7 1 4
+card 4 peach 4
+health 4 3 5
+card 4 savage_assault 1 5 6 7
+health 5 1 3
+health 6 1 4
+health 7 0 4
+dead 7
+alive 1 3 3
+fallen 2 0 4
+fallen 3 0 3
+alive 4 3 5
+alive 5 1 3
+alive 6 1 4
+fallen 7 0 4
+fallen 8 0 3

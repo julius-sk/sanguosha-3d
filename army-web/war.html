@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苍野 · 八阵川</title><link rel="stylesheet" href="war.css">
+</head><body>
+<header>
+ <h1>苍野</h1><em>战</em><div class="place">八阵川<span>四对四 · 身份战</span></div>
+ <div class="mission"><div id="mission">集结八军</div><small id="reserve"></small></div>
+ <nav><button id="sky" hidden></button><button id="audio">音效关</button><button id="log">战报</button><button id="help">军规</button><button id="new">新局</button></nav>
+</header>
+<main id="valley" aria-label="战场">
+ <aside id="dispatch"></aside><aside id="summary"></aside>
+ <div id="parade" hidden><button id="prev">‹</button><b id="paradeName"></b><button id="next">›</button></div><div id="detail" hidden></div>
+ <div id="loading">正在集结八军…</div>
+ <div id="notice" hidden></div>
+</main>
+<div id="line">
+ <strong id="phase">整备</strong>
+ <div id="tip" role="status">正在准备对局</div>
+ <span id="tactics"></span><button id="review" disabled>检阅</button><button id="roster" disabled>军帐</button><button id="info" hidden>牌义</button><button id="skip" hidden>跳过演出</button><button id="speed">常速</button>
+</div>
+<footer>
+ <section id="self"><div id="portrait"></div><small id="commander"></small><h2 id="role">待命</h2><div id="gear"></div></section>
+ <div id="hand" aria-label="手牌"></div>
+ <section id="commands">
+ <button id="commit" disabled>出牌</button>
+ <button id="pass" disabled>结束出牌</button>
+ <button id="auto" disabled>代选一次</button>
+ </section>
+</footer>
+<dialog id="panel"><header><h2 id="heading"></h2><button id="close">关闭</button></header><article id="paper"></article></dialog>
+<dialog id="draft" aria-labelledby="draftTitle">
+ <div class="draft-head"><span id="identity"></span><h2 id="draftTitle">阵前点将</h2><div id="leaders"></div></div>
+ <div class="guidance"><label class="weatherChoice">战场 <select id="terrain"></select></label><span id="forecast"></span>　依次选择首发与后备。<span id="principle"></span></div>
+ <div id="banners"></div>
+ <div class="deploy"><div id="order"></div><div class="choices"><button id="quick">电脑选将</button><button id="undo">重选</button><button id="swap">互换</button><button class="primary" id="march">出征</button></div></div>
+</dialog>
+<script src="war.js"></script></body></html>

@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苍野 · 八阵川</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#102322;color:#fff2d1;font:15px "Microsoft YaHei",sans-serif}
+canvas,main{position:absolute;inset:0}main{pointer-events:none;background:linear-gradient(#0c191af5,transparent 16%,transparent 74%,#081616 99%);text-shadow:0 2px 4px #10201f}
+header,footer,nav{display:flex;align-items:center;gap:16px}
+header{padding:2.5vh 4vw}h1{font:700 28px SimSun,serif;letter-spacing:5px;color:#ffdc93;margin:0}
+a,button{pointer-events:auto;color:inherit;cursor:pointer;font:inherit}a{margin-left:auto;text-decoration:none;border-bottom:1px solid #d6b674}
+button{background:#122624ee;border:1px solid #b29763;padding:10px 20px;color:#f8e4b8}
+button:hover,button[aria-pressed=true]{background:#773f29;border-color:#ffda86}
+button:disabled{opacity:.48;cursor:default}
+#flags button{position:absolute;transform:translate(-50%,-100%);padding:4px 9px;background:#0e2022ef;white-space:nowrap;font-size:13px;border-color:#877457;box-shadow:0 2px 6px #1117}
+#flags .eligible{border:2px solid #9deade}#flags .marked,#flags button:hover{background:#813f28;border-color:#ffde83}
+#flags i{display:block;height:3px;background:#e8c46e;margin-top:4px}
+footer{position:absolute;bottom:3vh;width:100%;flex-direction:column;gap:9px}
+nav{gap:8px}#message{background:#0b1a1cdd;padding:6px 18px;border-block:1px solid #b5995d88;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:710px),(max-height:530px){header{font-size:12px;gap:8px}h1{font-size:20px}button{padding:7px 10px;font-size:13px}#flags button{font-size:11px;padding:3px 5px}#message{font-size:12px;padding:5px}footer{gap:5px;bottom:1vh}}
+</style>
+<body><main>
+<header><h1>苍野</h1>八阵川　/　布局预览<a href="index.html">返回完整回放</a></header>
+<div id="flags"></div>
+<footer><div id="message" role="status"></div>
+<nav><button id="pick">选目标练习</button><button id="act">确认</button><button id="reset">复位</button><button id="watch">南蛮实录</button></nav>
+</footer></main>
+<script src="field.js"></script>
+</body></html>

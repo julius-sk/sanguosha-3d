@@ -1,0 +1,1269 @@
+{
+  "version": 1,
+  "seats": [
+    {
+      "seat": 1,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seat": 2,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seat": 3,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seat": 4,
+      "hp": 5,
+      "maxHp": 5
+    },
+    {
+      "seat": 5,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seat": 6,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seat": 7,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seat": 8,
+      "hp": 3,
+      "maxHp": 3
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "type": "card",
+      "source": 1,
+      "card": "iron_chain",
+      "targets": [
+        6,
+        8
+      ]
+    },
+    {
+      "seq": 2,
+      "type": "card",
+      "source": 1,
+      "card": "dilu",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "seq": 3,
+      "type": "card",
+      "source": 1,
+      "card": "slash",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 4,
+      "type": "health",
+      "seat": 3,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 5,
+      "type": "card",
+      "source": 1,
+      "card": "analeptic",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "seq": 6,
+      "type": "card",
+      "source": 2,
+      "card": "iron_chain",
+      "targets": [
+        3,
+        7
+      ]
+    },
+    {
+      "seq": 7,
+      "type": "card",
+      "source": 2,
+      "card": "dismantlement",
+      "targets": [
+        8
+      ]
+    },
+    {
+      "seq": 8,
+      "type": "card",
+      "source": 2,
+      "card": "five_elements_fan",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "seq": 9,
+      "type": "card",
+      "source": 2,
+      "card": "fire__slash",
+      "targets": [
+        8
+      ]
+    },
+    {
+      "seq": 10,
+      "type": "health",
+      "seat": 8,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 11,
+      "type": "health",
+      "seat": 3,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 12,
+      "type": "health",
+      "seat": 6,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 13,
+      "type": "health",
+      "seat": 7,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 14,
+      "type": "card",
+      "source": 2,
+      "card": "supply_shortage",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 15,
+      "type": "card",
+      "source": 3,
+      "card": "snatch",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "seq": 16,
+      "type": "card",
+      "source": 3,
+      "card": "triblade",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 17,
+      "type": "card",
+      "source": 3,
+      "card": "spear",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 18,
+      "type": "card",
+      "source": 3,
+      "card": "qinggang_sword",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 19,
+      "type": "card",
+      "source": 3,
+      "card": "peach",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 20,
+      "type": "health",
+      "seat": 3,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 21,
+      "type": "card",
+      "source": 3,
+      "card": "amazing_grace",
+      "targets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "seq": 22,
+      "type": "card",
+      "source": 4,
+      "card": "iron_chain",
+      "targets": [
+        6,
+        8
+      ]
+    },
+    {
+      "seq": 23,
+      "type": "card",
+      "source": 4,
+      "card": "crossbow",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "seq": 24,
+      "type": "card",
+      "source": 4,
+      "card": "double_swords",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "seq": 25,
+      "type": "card",
+      "source": 4,
+      "card": "savage_assault",
+      "targets": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "seq": 26,
+      "type": "health",
+      "seat": 5,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 27,
+      "type": "health",
+      "seat": 6,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 28,
+      "type": "health",
+      "seat": 7,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 29,
+      "type": "health",
+      "seat": 8,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 30,
+      "type": "health",
+      "seat": 1,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 31,
+      "type": "health",
+      "seat": 2,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 32,
+      "type": "health",
+      "seat": 3,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 33,
+      "type": "card",
+      "source": 4,
+      "card": "slash",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 34,
+      "type": "response",
+      "seat": 6,
+      "card": "jink"
+    },
+    {
+      "seq": 35,
+      "type": "card",
+      "source": 5,
+      "card": "snatch",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 36,
+      "type": "card",
+      "source": 5,
+      "card": "dayuan",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "seq": 37,
+      "type": "card",
+      "source": 5,
+      "card": "savage_assault",
+      "targets": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "seq": 38,
+      "type": "health",
+      "seat": 6,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 39,
+      "type": "card",
+      "source": 7,
+      "card": "peach",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 40,
+      "type": "health",
+      "seat": 6,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 41,
+      "type": "health",
+      "seat": 7,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 42,
+      "type": "health",
+      "seat": 8,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 43,
+      "type": "card",
+      "source": 7,
+      "card": "peach",
+      "targets": [
+        8
+      ]
+    },
+    {
+      "seq": 44,
+      "type": "health",
+      "seat": 8,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 45,
+      "type": "health",
+      "seat": 1,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 46,
+      "type": "health",
+      "seat": 2,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 47,
+      "type": "health",
+      "seat": 3,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 48,
+      "type": "card",
+      "source": 7,
+      "card": "peach",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 49,
+      "type": "health",
+      "seat": 3,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 50,
+      "type": "health",
+      "seat": 4,
+      "hp": 4,
+      "maxHp": 5
+    },
+    {
+      "seq": 51,
+      "type": "card",
+      "source": 5,
+      "card": "slash",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 52,
+      "type": "health",
+      "seat": 3,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 53,
+      "type": "card",
+      "source": 7,
+      "card": "peach",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 54,
+      "type": "health",
+      "seat": 3,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 55,
+      "type": "card",
+      "source": 6,
+      "card": "slash",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "seq": 56,
+      "type": "health",
+      "seat": 5,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 57,
+      "type": "card",
+      "source": 7,
+      "card": "eight_diagram",
+      "targets": [
+        7
+      ]
+    },
+    {
+      "seq": 58,
+      "type": "health",
+      "seat": 3,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 59,
+      "type": "card",
+      "source": 7,
+      "card": "analeptic",
+      "targets": [
+        7
+      ]
+    },
+    {
+      "seq": 60,
+      "type": "card",
+      "source": 8,
+      "card": "iron_chain",
+      "targets": [
+        6,
+        5
+      ]
+    },
+    {
+      "seq": 61,
+      "type": "card",
+      "source": 8,
+      "card": "dark_armor",
+      "targets": [
+        8
+      ]
+    },
+    {
+      "seq": 62,
+      "type": "card",
+      "source": 8,
+      "card": "archery_attack",
+      "targets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "seq": 63,
+      "type": "health",
+      "seat": 1,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 64,
+      "type": "health",
+      "seat": 2,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 65,
+      "type": "health",
+      "seat": 3,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 66,
+      "type": "health",
+      "seat": 4,
+      "hp": 3,
+      "maxHp": 5
+    },
+    {
+      "seq": 67,
+      "type": "health",
+      "seat": 5,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 68,
+      "type": "health",
+      "seat": 6,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 69,
+      "type": "status",
+      "seat": 6,
+      "state": "dead"
+    },
+    {
+      "seq": 70,
+      "type": "status",
+      "seat": 6,
+      "state": "waiting"
+    },
+    {
+      "seq": 71,
+      "type": "health",
+      "seat": 6,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 72,
+      "type": "health",
+      "seat": 6,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seq": 73,
+      "type": "replacement",
+      "seat": 6,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seq": 74,
+      "type": "health",
+      "seat": 6,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seq": 75,
+      "type": "health",
+      "seat": 7,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 76,
+      "type": "status",
+      "seat": 7,
+      "state": "dead"
+    },
+    {
+      "seq": 77,
+      "type": "status",
+      "seat": 7,
+      "state": "waiting"
+    },
+    {
+      "seq": 78,
+      "type": "health",
+      "seat": 7,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 79,
+      "type": "health",
+      "seat": 7,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seq": 80,
+      "type": "replacement",
+      "seat": 7,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seq": 81,
+      "type": "health",
+      "seat": 7,
+      "hp": 4,
+      "maxHp": 4
+    },
+    {
+      "seq": 82,
+      "type": "card",
+      "source": 8,
+      "card": "analeptic",
+      "targets": [
+        8
+      ]
+    },
+    {
+      "seq": 83,
+      "type": "card",
+      "source": 1,
+      "card": "duel",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 84,
+      "type": "health",
+      "seat": 6,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 85,
+      "type": "card",
+      "source": 1,
+      "card": "slash",
+      "targets": [
+        8
+      ]
+    },
+    {
+      "seq": 86,
+      "type": "health",
+      "seat": 8,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 87,
+      "type": "status",
+      "seat": 8,
+      "state": "dead"
+    },
+    {
+      "seq": 88,
+      "type": "status",
+      "seat": 8,
+      "state": "eliminated"
+    },
+    {
+      "seq": 89,
+      "type": "card",
+      "source": 2,
+      "card": "slash",
+      "targets": [
+        7
+      ]
+    },
+    {
+      "seq": 90,
+      "type": "health",
+      "seat": 7,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 91,
+      "type": "card",
+      "source": 2,
+      "card": "peach",
+      "targets": [
+        2
+      ]
+    },
+    {
+      "seq": 92,
+      "type": "health",
+      "seat": 2,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 93,
+      "type": "card",
+      "source": 2,
+      "card": "indulgence",
+      "targets": [
+        3
+      ]
+    },
+    {
+      "seq": 94,
+      "type": "card",
+      "source": 4,
+      "card": "savage_assault",
+      "targets": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "seq": 95,
+      "type": "health",
+      "seat": 5,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 96,
+      "type": "status",
+      "seat": 5,
+      "state": "dead"
+    },
+    {
+      "seq": 97,
+      "type": "status",
+      "seat": 5,
+      "state": "waiting"
+    },
+    {
+      "seq": 98,
+      "type": "health",
+      "seat": 5,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 99,
+      "type": "health",
+      "seat": 5,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 100,
+      "type": "replacement",
+      "seat": 5,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 101,
+      "type": "health",
+      "seat": 5,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 102,
+      "type": "health",
+      "seat": 6,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 103,
+      "type": "health",
+      "seat": 7,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 104,
+      "type": "health",
+      "seat": 1,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 105,
+      "type": "status",
+      "seat": 1,
+      "state": "dead"
+    },
+    {
+      "seq": 106,
+      "type": "status",
+      "seat": 1,
+      "state": "waiting"
+    },
+    {
+      "seq": 107,
+      "type": "health",
+      "seat": 1,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 108,
+      "type": "health",
+      "seat": 1,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 109,
+      "type": "replacement",
+      "seat": 1,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 110,
+      "type": "health",
+      "seat": 1,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 111,
+      "type": "health",
+      "seat": 2,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 112,
+      "type": "health",
+      "seat": 3,
+      "hp": 0,
+      "maxHp": 3
+    },
+    {
+      "seq": 113,
+      "type": "status",
+      "seat": 3,
+      "state": "dead"
+    },
+    {
+      "seq": 114,
+      "type": "status",
+      "seat": 3,
+      "state": "eliminated"
+    },
+    {
+      "seq": 115,
+      "type": "card",
+      "source": 5,
+      "card": "slash",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 116,
+      "type": "health",
+      "seat": 6,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 117,
+      "type": "card",
+      "source": 6,
+      "card": "iron_chain",
+      "targets": [
+        5,
+        2
+      ]
+    },
+    {
+      "seq": 118,
+      "type": "card",
+      "source": 6,
+      "card": "fire__slash",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "seq": 119,
+      "type": "health",
+      "seat": 5,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 120,
+      "type": "health",
+      "seat": 2,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 121,
+      "type": "status",
+      "seat": 2,
+      "state": "dead"
+    },
+    {
+      "seq": 122,
+      "type": "status",
+      "seat": 2,
+      "state": "eliminated"
+    },
+    {
+      "seq": 123,
+      "type": "card",
+      "source": 6,
+      "card": "blade",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 124,
+      "type": "card",
+      "source": 6,
+      "card": "guding_blade",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 125,
+      "type": "card",
+      "source": 6,
+      "card": "moon_spear",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 126,
+      "type": "card",
+      "source": 6,
+      "card": "peach",
+      "targets": [
+        6
+      ]
+    },
+    {
+      "seq": 127,
+      "type": "health",
+      "seat": 6,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 128,
+      "type": "card",
+      "source": 7,
+      "card": "dismantlement",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "seq": 129,
+      "type": "card",
+      "source": 7,
+      "card": "dismantlement",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "seq": 130,
+      "type": "card",
+      "source": 7,
+      "card": "dismantlement",
+      "targets": [
+        5
+      ]
+    },
+    {
+      "seq": 131,
+      "type": "card",
+      "source": 7,
+      "card": "snatch",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "seq": 132,
+      "type": "health",
+      "seat": 4,
+      "hp": 2,
+      "maxHp": 5
+    },
+    {
+      "seq": 133,
+      "type": "card",
+      "source": 7,
+      "card": "god_salvation",
+      "targets": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "seq": 134,
+      "type": "health",
+      "seat": 7,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 135,
+      "type": "health",
+      "seat": 4,
+      "hp": 3,
+      "maxHp": 5
+    },
+    {
+      "seq": 136,
+      "type": "health",
+      "seat": 5,
+      "hp": 3,
+      "maxHp": 3
+    },
+    {
+      "seq": 137,
+      "type": "health",
+      "seat": 6,
+      "hp": 3,
+      "maxHp": 4
+    },
+    {
+      "seq": 138,
+      "type": "card",
+      "source": 1,
+      "card": "vine",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "seq": 139,
+      "type": "card",
+      "source": 1,
+      "card": "nioh_shield",
+      "targets": [
+        1
+      ]
+    },
+    {
+      "seq": 140,
+      "type": "card",
+      "source": 1,
+      "card": "savage_assault",
+      "targets": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "seq": 141,
+      "type": "health",
+      "seat": 4,
+      "hp": 2,
+      "maxHp": 5
+    },
+    {
+      "seq": 142,
+      "type": "health",
+      "seat": 5,
+      "hp": 2,
+      "maxHp": 3
+    },
+    {
+      "seq": 143,
+      "type": "health",
+      "seat": 6,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 144,
+      "type": "health",
+      "seat": 7,
+      "hp": 2,
+      "maxHp": 4
+    },
+    {
+      "seq": 145,
+      "type": "card",
+      "source": 1,
+      "card": "slash",
+      "targets": [
+        7
+      ]
+    },
+    {
+      "seq": 146,
+      "type": "health",
+      "seat": 7,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 147,
+      "type": "card",
+      "source": 4,
+      "card": "peach",
+      "targets": [
+        4
+      ]
+    },
+    {
+      "seq": 148,
+      "type": "health",
+      "seat": 4,
+      "hp": 3,
+      "maxHp": 5
+    },
+    {
+      "seq": 149,
+      "type": "card",
+      "source": 4,
+      "card": "savage_assault",
+      "targets": [
+        1,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "seq": 150,
+      "type": "health",
+      "seat": 5,
+      "hp": 1,
+      "maxHp": 3
+    },
+    {
+      "seq": 151,
+      "type": "health",
+      "seat": 6,
+      "hp": 1,
+      "maxHp": 4
+    },
+    {
+      "seq": 152,
+      "type": "health",
+      "seat": 7,
+      "hp": 0,
+      "maxHp": 4
+    },
+    {
+      "seq": 153,
+      "type": "status",
+      "seat": 7,
+      "state": "dead"
+    },
+    {
+      "seq": 154,
+      "type": "end"
+    }
+  ]
+}

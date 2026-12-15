@@ -1,0 +1,7 @@
+node_modules/
+preview.png
+.edge/
+.env*
+size390.png
+size844.png
+verify-live.log

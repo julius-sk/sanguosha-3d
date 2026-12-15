@@ -1,0 +1,65 @@
+local baobian = fk.CreateSkill {
+  name = "baobian",
+  tags = { Skill.Compulsory },
+  related_skills = { "ol_ex__tiaoxin", "ex__paoxiao", "ol_ex__shensu" },
+}
+
+Fk:loadTranslationTable{
+  ["baobian"] = "豹变",
+  [":baobian"] = "锁定技，若你的体力值为3或更少，你视为拥有技能〖挑衅〗；若你的体力值为2或更少，你视为拥有技能〖咆哮〗；若你的体力值为1，"..
+  "你视为拥有技能〖神速〗。",
+
+  ["$baobian1"] = "变可生，不变则死。",
+  ["$baobian2"] = "适时而动，穷极则变。",
+}
+
+local function baobianChange(player, hp, skill_name)
+  local room = player.room
+  local skills = player.tag[baobian.name] or {}
+  if player.hp <= hp then
+    if not table.contains(skills, skill_name) then
+      player:broadcastSkillInvoke(baobian.name)
+      room:handleAddLoseSkills(player, skill_name, nil, false, true)
+      table.insert(skills, skill_name)
+    end
+  else
+    if table.contains(skills, skill_name) then
+      room:handleAddLoseSkills(player, "-"..skill_name, nil, false, true)
+      table.removeOne(skills, skill_name)
+    end
+  end
+  player.tag[baobian.name] = skills
+end
+
+---@param player ServerPlayer
+local handleBaoBianSkills = function (player)
+  baobianChange(player, 1, "ol_ex__shensu")
+  baobianChange(player, 2, "ex__paoxiao")
+  baobianChange(player, 3, "ol_ex__tiaoxin")
+end
+
+local spec = {
+  can_refresh = function(self, event, target, player, data)
+    return player:hasSkill(baobian.name, true)
+  end,
+  on_refresh = function(self, event, target, player, data)
+    handleBaoBianSkills(player)
+  end,
+}
+
+baobian:addEffect(fk.HpChanged, spec)
+baobian:addEffect(fk.MaxHpChanged, spec)
+
+baobian:addAcquireEffect(function (self, player)
+  handleBaoBianSkills(player)
+end)
+
+baobian:addLoseEffect(function (self, player, isDeath)
+  if not isDeath and #(player.tag[baobian.name] or {}) > 0 then
+    local handler = table.map(player.tag[baobian.name], function(name) return "-" .. name end)
+    player.room:handleAddLoseSkills(player, table.concat(handler, "|"), nil, false, true)
+    player.tag[baobian.name] = {}
+  end
+end)
+
+return baobian

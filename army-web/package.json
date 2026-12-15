@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "three": "^0.180.0"
+  },
+  "scripts": {
+    "build": "esbuild main.js --bundle --minify --outfile=battle.js && esbuild field-entry.js --bundle --minify --outfile=field.js",
+    "build:war": "esbuild war-entry.js --bundle --minify --outfile=war.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.1"
+  }
+}

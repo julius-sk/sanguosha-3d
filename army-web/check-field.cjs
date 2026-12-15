@@ -1,0 +1,40 @@
+﻿const {chromium}=require('playwright-core'),assert=require('node:assert/strict')
+;(async()=>{
+const browser=await chromium.launch({channel:'msedge',args:['--enable-unsafe-swiftshader']})
+try{
+const page=await browser.newPage({viewport:{width:1100,height:670}})
+const errors=[]
+page.on('pageerror',e=>errors.push(e.message))
+await page.goto(require('url').pathToFileURL(process.cwd()+'/field.html').href)
+await page.waitForSelector('#seat1')
+await page.click('#pick')
+await page.screenshot({path:'field-preview.png'})
+assert.equal(await page.locator('.eligible').count(),2)
+await page.click('#seat4')
+assert(await page.isDisabled('#act'))
+await page.click('#seat8')
+await page.click('#act')
+assert.match(await page.textContent('#message'),/已选 8/)
+await page.click('#watch')
+await page.click('#act')
+assert.equal(await page.textContent('#act'),'继续')
+await page.click('#act')
+await page.waitForFunction(()=>document.querySelector('#seat8').textContent.includes('待援'))
+await page.waitForFunction(()=>document.querySelector('#message').textContent.includes('片段结束'))
+assert.match(await page.textContent('#seat8'),/4\/4/)
+await page.click('#reset')
+assert.match(await page.textContent('#seat8'),/1\/3/)
+for(const [width,height] of [[390,844],[844,390],[1366,768]]){
+ await page.setViewportSize({width,height})
+ await page.waitForTimeout(400)
+ const overlap=await page.evaluate(()=>{
+ const boxes=[...document.querySelectorAll('#flags button,header,footer')].map(x=>x.getBoundingClientRect())
+ return boxes.some((a,i)=>boxes.slice(i+1).some(b=>a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top))
+ })
+ console.log(width,height,overlap)
+ assert(!overlap)
+}
+assert.deepEqual(errors,[])
+console.log('Field passed')
+}finally{await browser.close()}
+})()
